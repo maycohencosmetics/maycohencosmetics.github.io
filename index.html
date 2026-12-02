@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAY COHEN COSMETICS</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #344c43;
+  background: #faf9f6;
+}
+header {
+  padding: 30px 15px;
+  text-align: center;
+  border-bottom: 1px solid #e8e5df;
+}
+.brand {
+  font-family: Georgia, serif;
+  font-size: 27px;
+  letter-spacing: 3px;
+  direction: ltr;
+}
+.subbrand {
+  font-size: 10px;
+  letter-spacing: 5px;
+  margin-top: 8px;
+  direction: ltr;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 18px 8px;
+  font-size: 13px;
+}
+nav a {
+  color: #344c43;
+  text-decoration: none;
+}
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: #e9ede7;
+}
+.hero small {
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+h1 {
+  font-family: Georgia, serif;
+  font-size: 35px;
+  font-weight: normal;
+  direction: ltr;
+  margin: 25px 0;
+}
+.hero p {
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 30px;
+}
+.btn {
+  display: inline-block;
+  background: #344c43;
+  color: white;
+  text-decoration: none;
+  padding: 15px 35px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+section {
+  padding: 65px 20px;
+  text-align: center;
+}
+h2 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 29px;
+}
+.intro {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 18px;
+  max-width: 850px;
+  margin: 35px auto;
+}
+.service {
+  background: white;
+  padding: 35px 20px;
+  border: 1px solid #eae7e0;
+}
+.service h3 {
+  font-family: Georgia,serif;
+  font-weight: normal;
+}
+.service p {
+  color: #888;
+  font-size: 13px;
+}
+#booking { background: #e9ede7; }
+form {
+  max-width: 420px;
+  margin: 30px auto;
+  display: grid;
+  gap: 13px;
+}
+input,select {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #d9ddd6;
+  background: white;
+  font-size: 14px;
+}
+footer {
+  background: #344c43;
+  color: white;
+  padding: 35px 15px;
+  text-align: center;
+}
+footer p {
+  font-size: 11px;
+  letter-spacing: 3px;
+  direction: ltr;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">MAY COHEN</div>
+  <div class="subbrand">COSMETICS</div>
+</header>
+
+<nav>
+  <a href="#home">ראשי</a>
+  <a href="#services">הטיפולים שלי</a>
+  <a href="#booking">קביעת תור</a>
+</nav>
+
+<div class="hero" id="home">
+  <small>BEAUTY • ELEGANCE • YOU</small>
+  <h1>MAY COHEN COSMETICS</h1>
+  <p>היופי שלך, בדרך הטבעית והייחודית לך.</p>
+  <a href="#booking" class="btn">לקביעת תור</a>
+</div>
+
+<section id="services">
+  <h2>השירותים שלי</h2>
+  <p class="intro">תשומת לב לפרטים הקטנים, עם התאמה אישית לכל אחת.</p>
+
+  <div class="services">
+    <div class="service">
+      <h3>עיצוב גבות טבעיות</h3>
+      <p>עיצוב מדויק בהתאמה למבנה הפנים.</p>
+    </div>
+    <div class="service">
+      <h3>הרמת ריסים</h3>
+      <p>מראה ריסים מורם ומודגש.</p>
+    </div>
+    <div class="service">
+      <h3>הרמת גבות</h3>
+      <p>מראה גבות מסודר ומעוצב.</p>
+    </div>
+  </div>
+</section>
+
+<section id="booking">
+  <h2>קביעת תור</h2>
+  <p class="intro">בחרי טיפול והשאירי פרטים לתיאום.</p>
+
+  <form id="bookingForm">
+    <input id="name" type="text" placeholder="שם מלא" required>
+    <input id="phone" type="tel" placeholder="מספר טלפון" required>
+    <select id="service" required>
+      <option value="">בחרי טיפול</option>
+      <option>עיצוב גבות טבעיות</option>
+      <option>הרמת ריסים</option>
+      <option>הרמת גבות</option>
+    </select>
+    <input id="date" type="date" required>
+    <button class="btn" type="submit">שליחת בקשת תור</button>
+  </form>
+</section>
+
+<footer>
+  <div class="brand">MAY COHEN</div>
+  <p>COSMETICS</p>
+  <div>כל הזכויות שמורות © 2026</div>
+</footer>
+
+<script>
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+  alert("תודה! בשלב הבא נחבר את הטופס למערכת קביעת התורים.");
+});
+</script>
+
+</body>
+</html>
